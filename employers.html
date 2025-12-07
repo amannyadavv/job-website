@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Portal - Employers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Job Portal</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="employers.html">Employers</a>
+    <a href="apply.html">Apply</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<div class="container">
+    <h2>Employer Profile</h2>
+
+    <p class="note">
+        This form is only for front-end demonstration. It does not actually save data.
+    </p>
+
+    <form>
+        <div class="form-group">
+            <label for="cname">Company Name:</label>
+            <input type="text" id="cname" name="cname" placeholder="Enter company name">
+        </div>
+
+        <div class="form-group">
+            <label for="cemail">Company Email:</label>
+            <input type="email" id="cemail" name="cemail" placeholder="Enter company email">
+        </div>
+
+        <div class="form-group">
+            <label for="website">Website:</label>
+            <input type="text" id="website" name="website" placeholder="https://example.com">
+        </div>
+
+        <div class="form-group">
+            <label for="cdesc">Company Description:</label>
+            <textarea id="cdesc" name="cdesc" placeholder="Write about your company"></textarea>
+        </div>
+
+        <h3>Post a Job</h3>
+
+        <div class="form-group">
+            <label for="jobtitle">Job Title:</label>
+            <input type="text" id="jobtitle" name="jobtitle">
+        </div>
+
+        <div class="form-group">
+            <label for="jobtype">Job Type:</label>
+            <select id="jobtype" name="jobtype">
+                <option value="">--Select--</option>
+                <option>Full Time</option>
+                <option>Part Time</option>
+                <option>Internship</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="jobloc">Location:</label>
+            <input type="text" id="jobloc" name="jobloc">
+        </div>
+
+        <div class="form-group">
+            <label for="jobdesc">Job Description:</label>
+            <textarea id="jobdesc" name="jobdesc"></textarea>
+        </div>
+
+        <input type="submit" value="Save Profile & Job">
+    </form>
+
+    <p class="note">
+        In a real system this data would be stored in a database and shown on Jobs page.
+    </p>
+</div>
+
+</body>
+</html>

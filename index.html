@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Portal - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Job Portal</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="employers.html">Employers</a>
+    <a href="apply.html">Apply</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<div class="container">
+    <h2>Welcome to the Job Portal</h2>
+    <p>
+        This is a basic job website where companies can post jobs and students can search and apply.
+        It is only a front-end demo (HTML, CSS and a little JavaScript on login page).
+    </p>
+
+    <h3>Search Jobs</h3>
+    <!-- Just submits to jobs.html, no real search logic -->
+    <form action="jobs.html" method="get">
+        <div class="form-group">
+            <label for="keyword">Keyword (eg. Developer, Designer):</label>
+            <input type="text" id="keyword" name="keyword" placeholder="Enter keyword">
+        </div>
+        <input type="submit" value="Search">
+    </form>
+
+    <h3>Features</h3>
+    <ul>
+        <li>View job listings</li>
+        <li>Apply for jobs with resume upload</li>
+        <li>Basic employer profile form</li>
+        <li>Simple login page with JavaScript validation</li>
+    </ul>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Portal - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Job Portal</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="employers.html">Employers</a>
+    <a href="apply.html">Apply</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<div class="container">
+    <h2>Login</h2>
+
+    <p class="note">
+        This is only front-end validation using JavaScript. Username: <b>student</b>, Password: <b>1234</b>
+    </p>
+
+    <form onsubmit="return doLogin();">
+        <div class="form-group">
+            <label for="user">Username:</label>
+            <input type="text" id="user" name="user">
+        </div>
+
+        <div class="form-group">
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="pass">
+        </div>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <p id="msg" class="note"></p>
+</div>
+
+<script>
+// very simple login validation
+function doLogin(){
+    var u = document.getElementById("user").value;
+    var p = document.getElementById("pass").value;
+    var m = document.getElementById("msg");
+
+    if(u === "" || p === ""){
+        m.style.color = "red";
+        m.textContent = "Please enter both username and password.";
+        return false;
+    }
+
+    if(u === "student" && p === "1234"){
+        m.style.color = "green";
+        m.textContent = "Login successful. Redirecting to home page...";
+        // simple redirect after 1 second
+        setTimeout(function(){
+            window.location.href = "index.html";
+        }, 1000);
+        return false;
+    } else {
+        m.style.color = "red";
+        m.textContent = "Invalid username or password.";
+        return false;
+    }
+}
+</script>
+
+</body>
+</html>
